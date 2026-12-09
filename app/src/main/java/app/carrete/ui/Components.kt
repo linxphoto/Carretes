@@ -539,10 +539,12 @@ fun RollCard(roll: Roll, count: Int, onClick: () -> Unit, modifier: Modifier = M
                 Text(roll.loadedDate, color = Pal.TextMuted, fontWeight = FontWeight.Medium, fontSize = 12.sp, letterSpacing = 0.5.sp, maxLines = 1)
             }
         }
-        Box(
-            Modifier.padding(end = 14.dp).size(32.dp).clip(CircleShape).background(kind.accent),
-            contentAlignment = Alignment.Center,
-        ) { Text("$count", color = kind.onAccent, fontWeight = FontWeight.Black, fontSize = 14.sp) }
+        // Separador fino y contador «hechas/total», alineado en todas las fichas.
+        Box(Modifier.padding(vertical = 14.dp).width(1.dp).fillMaxHeight().background(Pal.TextMuted.copy(alpha = 0.25f)))
+        Row(Modifier.width(76.dp).padding(horizontal = 6.dp), horizontalArrangement = Arrangement.Center) {
+            Text("$count", color = kind.accent, fontWeight = FontWeight.SemiBold, fontSize = 17.sp, maxLines = 1, modifier = Modifier.alignByBaseline())
+            Text("/${roll.exposures}", color = Pal.TextMuted, fontWeight = FontWeight.Medium, fontSize = 13.sp, maxLines = 1, modifier = Modifier.alignByBaseline())
+        }
     }
 }
 

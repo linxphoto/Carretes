@@ -15,8 +15,8 @@ android {
         applicationId = "app.carrete"
         minSdk = 26
         targetSdk = 35
-        versionCode = 14
-        versionName = "2.3"
+        versionCode = 15
+        versionName = "2.4"
     }
 
     // Clave de firma de release: keystore.properties (no se comparte ni se sube a git).
