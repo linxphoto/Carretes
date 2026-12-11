@@ -1,4 +1,4 @@
-# Carrete
+# Carretes
 
 **ES** · Cuaderno de carretes para fotografía analógica en Android, con fotómetro y exportación de metadatos a Lightroom.
 **EN** · A film-roll logbook for analog photography on Android, with a light meter and metadata export to Lightroom.
